@@ -17,3 +17,6 @@ php artisan migration
 ```
 php artisan migration:refresh
 ```
+```
+php artisan make:seeder BookSeeder
+```
