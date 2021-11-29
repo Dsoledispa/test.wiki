@@ -20,3 +20,6 @@ php artisan migration:refresh
 ```
 php artisan make:seeder BookSeeder
 ```
+```
+php artisan migrate:fresh --seed
+```
