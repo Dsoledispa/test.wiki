@@ -14,5 +14,6 @@ php artisan migrate
 ```
 php artisan migration
 ```
+```
 php artisan migration:refresh
 ```
