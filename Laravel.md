@@ -9,6 +9,9 @@ php artisan serve
 php artisan make:model Book -mcr
 ```
 ```
+php artisan migrate
+```
+```
 php artisan migration
 ```
 ```
