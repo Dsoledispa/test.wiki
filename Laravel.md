@@ -23,3 +23,6 @@ php artisan make:seeder BookSeeder
 ```
 php artisan migrate:fresh --seed
 ```
+```
+php artisan storage:link
+```
